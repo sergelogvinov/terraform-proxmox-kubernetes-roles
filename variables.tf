@@ -23,6 +23,12 @@ variable "ccm_role_id" {
   default     = "Kubernetes-CCM"
 }
 
+variable "ccm_feature_hagroups" {
+  description = "Enable get HA groups through guest agent for CCM"
+  type        = bool
+  default     = false
+}
+
 variable "ccm_feature_network_agent" {
   description = "Enable get network IPs through guest agent for CCM"
   type        = bool

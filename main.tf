@@ -5,6 +5,9 @@ locals {
 
   ccm = sort(flatten([
     "VM.Audit",
+    var.ccm_feature_hagroups ? [
+      "Sys.Audit",
+    ] : [],
     var.ccm_feature_network_agent ? [
       "VM.GuestAgent.Audit"
     ] : [],
