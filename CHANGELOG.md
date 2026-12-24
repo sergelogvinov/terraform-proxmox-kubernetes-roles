@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0](https://github.com/sergelogvinov/terraform-proxmox-kubernetes-roles/compare/v0.1.0...v0.2.0) (2026-12-24)
+
+
+### Features
+
+* ha groups ([b597e80](https://github.com/sergelogvinov/terraform-proxmox-kubernetes-roles/commit/b597e80994c5ffacca02ee264e655f3ab5164f9a))
+
 ## [0.1.0](https://github.com/sergelogvinov/terraform-proxmox-kubernetes-roles/compare/v0.0.1...v0.1.0) (2026-01-18)
 
 
